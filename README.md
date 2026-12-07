@@ -1,22 +1,19 @@
 # Calculadora de reducción de jornada – FETICO
 
-Web estática preparada para publicarse con **GitHub Pages**.
+Paquete de sustitución para GitHub Pages. Mantiene la misma interfaz, controles, cálculos y presentación de la web actual.
 
 ## Archivos
-- `index.html`: calculadora web.
-- `assets/logo-fetico.png`: logotipo corporativo.
-- `.nojekyll`: evita el procesamiento de Jekyll.
+- `index.html`: página principal.
+- `style.css`: estilos originales extraídos sin cambios.
+- `script.js`: lógica original de la calculadora y datos de calendario 2027 actualizados desde la hoja `2027 R` del Excel.
+- `assets/logo-fetico.png`: conserva el logotipo que ya existe en el repositorio publicado.
+- `.nojekyll`: archivo de configuración para GitHub Pages.
 
-## Publicar en GitHub Pages
-1. Crea un repositorio nuevo en GitHub, por ejemplo `calculadora-reduccion-fetico`.
-2. Sube el contenido de esta carpeta (no hace falta subir la carpeta contenedora).
-3. En el repositorio, entra en **Settings → Pages**.
-4. En **Build and deployment**, selecciona **Deploy from a branch**.
-5. Elige la rama `main` y la carpeta `/(root)`, y guarda.
-6. GitHub mostrará la dirección pública de la web en esa misma sección.
+## Sustitución en GitHub
+1. Descomprime este paquete.
+2. Sube y sustituye `index.html`, `style.css` y `script.js` en la raíz del repositorio.
+3. Mantén la carpeta `assets` que ya existe en el repositorio (este paquete no incluye el logotipo porque no venía entre los archivos facilitados).
+4. Mantén o crea `.nojekyll` en la raíz.
+5. Haz commit en la rama publicada y espera a que GitHub Pages despliegue los cambios.
 
-## Actualizar la calculadora
-Cuando haya cambios, sustituye `index.html` y/o los recursos de `assets/` y haz commit en la rama publicada.
-
-## Nota
-La estructura está preparada para GitHub Pages. Los cálculos y reglas de la calculadora se mantienen como estaban en la versión de trabajo; el cambio de esta entrega es principalmente visual y de empaquetado.
+**Importante:** el calendario 2027 queda incorporado en `CALENDAR_2027` dentro de `script.js`. La interfaz visible y los cálculos actuales se mantienen sin cambios.
